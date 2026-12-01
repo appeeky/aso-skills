@@ -2,7 +2,7 @@
 
 
 <a href="https://www.appeeky.com">
-  <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b5872442-99f9-4e66-8667-96eb03e55f98" />
+  <img src="./.github/assets/cover.gif" alt="Animated pixel-art meadow by day: a puffin on a laptop among coding agents asks for an ASO audit, and the aso-audit, keyword-research, metadata-optimization and competitor-analysis skills report back one by one." width="100%" />
 </a>
 <div align="center">
 <p align="center">
